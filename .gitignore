@@ -1,0 +1,40 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Byte-compiled / optimized / DLL files
+*.pyo
+*.so
+*.dll
+
+# Logs
+*.log
+
+# Coverage / test
+.coverage
+.pytest_cache/
+htmlcov/
+
+# SQLAlchemy / Alembic migrations (if generated)
+alembic.ini
+alembic/
+
+# Cursor / VSCode AI metadata
+.cursor/
